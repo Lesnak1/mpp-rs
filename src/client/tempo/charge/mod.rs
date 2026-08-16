@@ -710,7 +710,7 @@ pub struct SignOptions {
     pub rpc_url: Option<String>,
     /// Override the transaction nonce (otherwise fetched as pending via `eth_getTransactionCount`).
     pub nonce: Option<u64>,
-    /// Override the nonce key (default: `U256::ZERO`).
+    /// Override the nonce key (default: `U256::MAX`, i.e. expiring nonces).
     pub nonce_key: Option<U256>,
     /// Override the gas limit (otherwise estimated via `eth_estimateGas`).
     pub gas_limit: Option<u64>,
